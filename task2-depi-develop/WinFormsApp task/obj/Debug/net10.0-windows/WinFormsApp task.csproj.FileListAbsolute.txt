@@ -1,0 +1,149 @@
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.csproj.AssemblyReference.cache
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp_task.Form1.resources
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.csproj.GenerateResource.cache
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.AssemblyInfoInputs.cache
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.AssemblyInfo.cs
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.csproj.CoreCompileInputs.cache
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\WinFormsApp task.exe
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\WinFormsApp task.deps.json
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\WinFormsApp task.runtimeconfig.json
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\WinFormsApp task.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\WinFormsApp task.pdb
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Azure.Core.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Azure.Identity.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Humanizer.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Build.Framework.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Mono.TextTemplating.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.ClientModel.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Composition.AttributedModel.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Composition.Convention.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Composition.Hosting.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Composition.Runtime.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Composition.TypedParts.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\System.Memory.Data.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinForms.05BA1053.Up2Date
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\refint\WinFormsApp task.dll
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.pdb
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\WinFormsApp task.genruntimeconfig.cache
+C:\Users\mmsaa\source\repos\task for depi windows forms CRUD\WinFormsApp task\obj\Debug\net10.0-windows\ref\WinFormsApp task.dll
